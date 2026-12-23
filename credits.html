@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070708">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>片尾名单 · 赵文博快撤回，群里有做视频的！</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main class="credits">
+  <h1 class="sr-only">片尾名单</h1>
+  <a class="end-links" href="index.html" aria-label="返回生日首映"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg><span>返回</span></a>
+  <button type="button" class="roll-toggle" data-mode="pause" hidden aria-label="暂停字幕">
+    <svg class="pause-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="2.5"/></svg>
+    <svg class="resume-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l13 8-13 8z"/></svg>
+    <svg class="again-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4.4 9a8 8 0 1 1-.15 5"/></svg>
+  </button>
+  <div class="roll">
+    <div><h2>领衔主演</h2><h3>赵文博</h3></div>
+    <div><h2>演员</h2>
+      <ul><li>lx</li><li>yg</li><li>sxyl</li><li>hhy</li><li>pz</li><li>lyq</li></ul>
+    </div>
+    <dl>
+      <dt>导演</dt><dd>puma</dd>
+      <dt>编剧</dt><dd>puma</dd>
+      <dt>剪辑</dt><dd>puma</dd>
+      <dt>摄像</dt><dd>puma</dd>
+    </dl>
+    <div><p class="fin">剧终</p><p class="studio">黑奶龙</p></div>
+  </div>
+  <a class="source-mark" href="assets/NOTICE.txt" target="_blank" rel="noopener" title="素材署名" aria-label="素材署名"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.4v.2" stroke-width="2"/></svg></a>
+</main>
+<script>
+(()=>{
+  const view=document.querySelector('.credits');
+  const reel=view.querySelector('.roll');
+  const key=view.querySelector('.roll-toggle');
+  const reduced=matchMedia('(prefers-reduced-motion:reduce)');
+  function display(mode){
+    key.dataset.mode=mode;
+    const title={pause:'暂停字幕',resume:'继续字幕',again:'重播字幕'}[mode];
+    key.setAttribute('aria-label',title);
+    key.title=title;
+    reel.classList.toggle('frozen',mode==='resume');
+    key.hidden=reduced.matches;
+  }
+  function start(){
+    if(view.hidden)return;
+    reel.style.animation='none';
+    void reel.offsetWidth;
+    reel.style.animation='';
+    display('pause');
+  }
+  function toggle(){
+    if(key.dataset.mode==='again')start();
+    else display(key.dataset.mode==='pause'?'resume':'pause');
+  }
+  key.addEventListener('click',toggle);
+  reel.addEventListener('animationend',e=>{if(e.animationName==='rollup')display('again')});
+  document.addEventListener('keydown',e=>{
+    if(view.hidden||e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.key==='Escape')view.querySelector('.end-links').click();
+    if(!key.hidden && e.code==='Space'&&e.target===document.body){e.preventDefault();if(!e.repeat)toggle()}
+  });
+  if(reduced.addEventListener)reduced.addEventListener('change',start);
+  window.addEventListener('hashchange',start);
+  if(!view.hidden)start();
+})();
+</script>
+</body></html>

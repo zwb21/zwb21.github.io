@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2026 KanadeK
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Source: https://github.com/KanadeK/miaocui-jiao-cat-codex-pet/blob/main/media/hero.png
+# Notice
+
+## Project scope
+
+妙脆角小猫 is an unofficial, non-commercial Codex Desktop pet package. It is not endorsed by, sponsored by, or affiliated with OpenAI, KFC, or any third party.
+
+## Artwork provenance
+
+- The character appearance is based only on a reference image supplied and approved for this project by the repository owner.
+- No public-search image, sticker pack, brand asset, or downloaded third-party file is included in this repository.
+- The stored transparent cutout and all atlas, GIF, and preview files are local transformations of that approved source; no generative redraw is used.
+- The original full reference image is not redistributed in this repository.
+
+## License scope
+
+The MIT License covers repository code, documentation, and project-specific transformations only to the extent the contributor owns them. It does not grant any right in external characters, trademarks, or source material outside this repository.
+
+## Attribution or removal request
+
+Open a GitHub issue with a reliable primary source and a clear description of the requested attribution, correction, or removal.
+
